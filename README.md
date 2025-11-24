@@ -196,4 +196,4 @@ app/
 
 ### 1440px – Large Desktop
 ![1440px A](/docs/snapshots/1440-a.png)
-![1440px B](/docs/snapshots/1440-b.png)
+![1440px B](docs/snapshots/1440-b.png)
