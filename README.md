@@ -168,3 +168,11 @@ src/
       ErrorBoundary.tsx
     utils/
       formatters.ts     # formatPrice, formatPercent,
+      constants.ts
+      helpers.ts
+      mockApi.ts        # mock token fetching per tab
+    types/
+      common.types.ts
+
+app/
+  globals.css           # Tailwind + custom shimmer animation, global styles
