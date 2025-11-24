@@ -11,8 +11,7 @@ This project implements the frontend assignment:
 
 ## 🌍 Live Demo
 
-- **Vercel Deployment:** _TODO – replace with your deployed URL_  
-  Example: `https://axiom-pulse-table.vercel.app/pulse`
+- **Vercel Deployment:** https://axiom-token-trading-table-git-main-koushiki-mridhas-projects.vercel.app?_vercel_share=aLbSiAmeZGZoC9N5tUv95YOOgDQadwg6
 
 - **YouTube Demo (1–2 minutes):** _TODO – add public video link here_
 
