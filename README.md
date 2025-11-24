@@ -177,23 +177,23 @@ src/
 app/
   globals.css           # Tailwind + custom shimmer animation, global styles
 
-## Responsive Snapshots
+---
 
-## Responsive Snapshots
+## 📸 Responsive Snapshots
 
-- 320px – small phone  
-  ![320px A](./docs/snapshots/320-a.png)  
-  ![320px B](./docs/snapshots/320-b.png)  
-  ![320px C](./docs/snapshots/320-c.png)
+### 320px – Small Phone
+![320px A](/docs/snapshots/320-a.png)
+![320px B](/docs/snapshots/320-b.png)
+![320px C](/docs/snapshots/320-c.png)
 
-- 768px – tablet  
-  ![768px A](./docs/snapshots/768-a.png)  
-  ![768px B](./docs/snapshots/768-b.png)
+### 768px – Tablet
+![768px A](/docs/snapshots/768-a.png)
+![768px B](/docs/snapshots/768-b.png)
 
-- 1024px – small desktop  
-  ![1024px A](./docs/snapshots/1024-a.png)  
-  ![1024px B](./docs/snapshots/1024-b.png)
+### 1024px – Small Desktop
+![1024px A](/docs/snapshots/1024-a.png)
+![1024px B](/docs/snapshots/1024-b.png)
 
-- 1440px – large desktop  
-  ![1440px A](./docs/snapshots/1440-a.png)  
-  ![1440px B](./docs/snapshots/1440-b.png)
+### 1440px – Large Desktop
+![1440px A](/docs/snapshots/1440-a.png)
+![1440px B](/docs/snapshots/1440-b.png)
