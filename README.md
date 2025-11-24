@@ -179,19 +179,21 @@ app/
 
 ## Responsive Snapshots
 
+## Responsive Snapshots
+
 - 320px – small phone  
-  ![320px](./docs/snapshots/320(a).png)
-  (./docs/snapshots/320(b).png)
-  (./docs/snapshots/320(c).png)
+  ![320px A](./docs/snapshots/320-a.png)  
+  ![320px B](./docs/snapshots/320-b.png)  
+  ![320px C](./docs/snapshots/320-c.png)
 
 - 768px – tablet  
-  ![768px](./docs/snapshots/768(a).png)
-  (./docs/snapshots/768(b).png)
+  ![768px A](./docs/snapshots/768-a.png)  
+  ![768px B](./docs/snapshots/768-b.png)
 
 - 1024px – small desktop  
-  ![1024px](./docs/snapshots/1024(a).png)
-  (./docs/snapshots/1024(b).png)
+  ![1024px A](./docs/snapshots/1024-a.png)  
+  ![1024px B](./docs/snapshots/1024-b.png)
 
 - 1440px – large desktop  
-  ![1440px](./docs/snapshots/1440(a).png)
-  (./docs/snapshots/1440(b).png)
+  ![1440px A](./docs/snapshots/1440-a.png)  
+  ![1440px B](./docs/snapshots/1440-b.png)
