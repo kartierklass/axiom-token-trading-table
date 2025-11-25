@@ -13,7 +13,7 @@ This project implements the frontend assignment:
 
 - **Vercel Deployment:** https://axiom-token-trading-table-git-main-koushiki-mridhas-projects.vercel.app?_vercel_share=aLbSiAmeZGZoC9N5tUv95YOOgDQadwg6
 
-- **YouTube Demo (1–2 minutes):** _TODO – add public video link here_
+- **YouTube Demo (1–2 minutes):** https://www.youtube.com/watch?v=qfMrhEmaPUA
 
 ---
 
